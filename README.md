@@ -5,6 +5,7 @@ Typing Pro - সরকারি চাকরির BCC টাইপিং পর
 Bangla & English typing test with practice mode, exam mode and WPM result.
 
 ![টাইপিং প্রো - ১০০+ প্যাসেজ](typing-pro-banner-100.png)
+![টাইপিং প্রো - টপ ফিচার](og-banner.jpg)
 
 বৈশিষ্ট্য:
 - বিজয় ইউনিকোড লেআউটে বাংলা টাইপিং, সাথে ইংরেজি
